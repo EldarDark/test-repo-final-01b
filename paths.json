@@ -1,10 +1,10 @@
 {
   "mappings": [
-    "/content/aem-boilerplate/:/",
-    "/content/aem-boilerplate/configuration:/.helix/config.json",
-    "/content/aem-boilerplate/metadata:/metadata.json"
+    "/content/test-repo-final-01b/:/",
+    "/content/test-repo-final-01b/configuration:/.helix/config.json",
+    "/content/test-repo-final-01b/metadata:/metadata.json"
   ],
   "includes": [
-    "/content/aem-boilerplate/"
+    "/content/test-repo-final-01b/"
   ]
 }
